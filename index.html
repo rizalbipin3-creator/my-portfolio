@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bipin Rizal | Cyberpunk Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="cursor"></div>
+
+    <div id="loader">
+        <h1 class="glitch" data-text="SYSTEM_LOADING...">SYSTEM_LOADING...</h1>
+    </div>
+
+    <canvas id="matrix"></canvas>
+
+    <audio id="bg-music" loop>
+        <source src="your-cyberpunk-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <nav>
+        <div class="logo">BR<span class="neon-text">_OS</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="music-toggle" class="btn"><i class="fas fa-music"></i> BGM: OFF</button>
+    </nav>
+
+    <section id="hero">
+        <div class="profile-img-container">
+            <img src="https://via.placeholder.com/200/000000/00ff00?text=BR" alt="Bipin Rizal" class="https://i.postimg.cc/BZ1gF2z0/58159E5D-9B54-40BE-8D28-027B8C9028E7.jpg
+
+        </div>
+        <h1 class="glitch" data-text="Bipin Rizal">Bipin Rizal</h1>
+        <h2 id="typing-text" class="neon-text-blue"></h2>
+        <p class="subtitle">Grade 11 Computer Science Student | Lincoln College, Kathmandu 🇳🇵</p>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="section-title"><span class="neon-text">> </span>About Me</h2>
+        <div class="terminal-box">
+            <div class="terminal-header">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="title">user@bipin:~/about</span>
+            </div>
+            <div class="terminal-body">
+                <p>> I am Bipin Rizal, a 17-year-old student from Nuwakot, Nepal.</p>
+                <p>> Currently studying Computer Science in Grade 11 at Lincoln College, Kathmandu.</p>
+                <p>> I am passionate about gaming, content creation, and exploring the world of ethical hacking. I love learning new digital skills and building my identity online.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="container">
+        <h2 class="section-title"><span class="neon-text">> </span>Education 🎓</h2>
+        <div class="card neon-border">
+            <h3><i class="fas fa-graduation-cap"></i> Lincoln College</h3>
+            <p><strong>Location:</strong> Samakhushi, Kathmandu</p>
+            <p><strong>Study Level:</strong> Grade 11</p>
+            <p><strong>Faculty:</strong> Computer Science</p>
+            <hr>
+            <p class="extra-info"><em>"Focused on technology and future in cybersecurity and digital creativity."</em></p>
+        </div>
+    </section>
+
+    <section id="gamer" class="container">
+        <h2 class="section-title"><span class="neon-text-purple">> </span>My Gaming Journey 🎮</h2>
+        <div class="card neon-border-purple">
+            <p>Gaming is more than just fun for me — it's my passion and lifestyle. I enjoy competitive gameplay, improving my strategies, and exploring new worlds. Every game teaches me focus, discipline, and creativity.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2 class="section-title"><span class="neon-text">> </span>System Capabilities</h2>
+        
+        <div class="skill-box">
+            <span class="title">Gaming 🎮</span>
+            <div class="skill-bar"><div class="skill-per" style="width: 90%;"></div></div>
+        </div>
+        <div class="skill-box">
+            <span class="title">Content Creation 📱</span>
+            <div class="skill-bar"><div class="skill-per blue" style="width: 80%;"></div></div>
+        </div>
+        <div class="skill-box">
+            <span class="title">Ethical Hacking (Beginner Level) 💻</span>
+            <div class="skill-bar"><div class="skill-per green" style="width: 45%;"></div></div>
+        </div>
+        <div class="skill-box">
+            <span class="title">Social Media Creativity 🔥</span>
+            <div class="skill-bar"><div class="skill-per purple" style="width: 75%;"></div></div>
+        </div>
+    </section>
+
+    <section id="gallery" class="container">
+        <h2 class="section-title"><span class="neon-text">> </span>Data_Core_Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://via.placeholder.com/400x300/111/0f0?text=Gaming+Setup" alt="Gallery 1"></div>
+            <div class="gallery-item"><img src="https://via.placeholder.com/400x300/111/0ff?text=Coding" alt="Gallery 2"></div>
+            <div class="gallery-item"><img src="https://via.placeholder.com/400x300/111/b1f?text=Content+Creation" alt="Gallery 3"></div>
+            <div class="gallery-item"><img src="https://via.placeholder.com/400x300/111/0f0?text=Cyber+Vibe" alt="Gallery 4"></div>
+        </div>
+    </section>
+
+    <section id="social" class="container text-center">
+        <h2 class="section-title"><span class="neon-text">> </span>Connect_Nodes</h2>
+        <div class="social-links">
+            <a href="#" class="social-icon neon-border-purple"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon neon-border-blue"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon neon-border"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="social-icon neon-border red"><i class="fab fa-youtube"></i></a>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2 class="section-title"><span class="neon-text">> </span>Transmit_Message</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="ID/Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea rows="5" placeholder="Enter encrypted message here..." required></textarea>
+            <button type="submit" class="btn submit-btn">Send Data <i class="fas fa-paper-plane"></i></button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Bipin Rizal | All Rights Reserved.</p>
+        <p class="small-text">Sys_Status: Online | Protocol: Cyberpunk</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
